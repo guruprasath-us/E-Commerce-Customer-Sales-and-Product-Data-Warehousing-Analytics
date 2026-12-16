@@ -1,4 +1,4 @@
-# E-commerce_Data_Warehousing
+# E-Commerce Customer, Sales and Product Data Warehousing & Analytics
 🛒 E-Commerce Data Warehousing Using SQL
 
 A SQL-based Data Warehouse project designed to organize e-commerce data and support business analysis and reporting.
